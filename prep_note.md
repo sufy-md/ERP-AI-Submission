@@ -6,7 +6,7 @@
 ---
 
 ## 1. Summary / state
-- Save file included: `save.zip` (located at root of `prep_submission/`).  
+- Save file included: `GettingCloser.zip` (located at root of `prep_submission/`).  
 - Blueprints provided in `blueprints.txt` (Smelting Block, Green Circuit Assembly, Belt Balancer / Reverser, Solar Panel Column, etc).  
 - Screenshots included: production graph, miner UI, furnace UI, assembler UI, splitter UI, minimap.  
 - Recording included: `recording.mp4`. 3 minute capture of the base followed by about 1.5 minute of concluding the tutorial. Here's the [link to YouTube upload.](https://youtu.be/QsdjgKXsC5I)
